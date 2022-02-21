@@ -43,7 +43,7 @@ We are using Python and Open CV as our back end for our camera. We are using Ope
 ## Testing Frameworks:
 ![](https://www.cypress.io/img/logo-dark.4e8064a6.png)
 
-We are Cypress, a Javascript End to End testing framework as our FrontEnd testing framework, for writing and automating UI tests.
+We Used Cypress, a Javascript End to End testing framework as our FrontEnd testing framework, for writing and automating UI tests.
 
 ![](http://coreyms.com/wp-content/uploads/2017/08/Python-Unit-Testing.png)
 
